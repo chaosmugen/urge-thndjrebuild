@@ -7254,3 +7254,4 @@ ruby40/lib/ruby/gems/**/ext/**/*.o
 .idea/
 *.orig
 ruby40/lib/ruby/gems/**/cache/**/*.gem
+build_windows_noavx2.log
